@@ -1,0 +1,13 @@
+# Configurazioni personali (contengono il testo delle macro)
+progetto.json
+backup_*.json
+tastiera originale.json
+*.json
+
+# Build
+eseguibile/
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
