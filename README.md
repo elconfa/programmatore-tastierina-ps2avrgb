@@ -55,8 +55,9 @@ Altri modelli con lo stesso firmware dovrebbero funzionare cambiando la tabella 
 ## Avvio rapido
 
 ### Con l'eseguibile (consigliato)
-1. Scarica `Programmatore tastierina.exe` dalla pagina **Releases**, oppure crealo
-   (vedi [Creare l'eseguibile](#creare-leseguibile)).
+1. **[⬇️ Scarica Programmatore.tastierina.exe](https://github.com/elconfa/programmatore-tastierina-ps2avrgb/releases/latest/download/Programmatore.tastierina.exe)**
+   (ultima versione, dalla pagina [Releases](https://github.com/elconfa/programmatore-tastierina-ps2avrgb/releases)),
+   oppure crealo tu (vedi [Creare l'eseguibile](#creare-leseguibile)).
 2. Collega la tastierina e fai doppio clic sull'exe. Non servono Python né driver.
 3. Se compare *"Windows ha protetto il PC"*: **Ulteriori informazioni → Esegui comunque**.
 
